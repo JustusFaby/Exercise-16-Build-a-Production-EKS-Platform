@@ -1,4 +1,4 @@
-# Exercise 16: Build a Production EKS Platform
+Production EKS Platform
 
 This repository contains the Infrastructure as Code (IaC) to deploy a production-ready Amazon Elastic Kubernetes Service (EKS) cluster using **Terraform** and **Terragrunt**.
 
